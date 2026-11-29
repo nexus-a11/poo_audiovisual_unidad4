@@ -1,0 +1,6 @@
+tipo;id;titulo;duracionMinutos;genero;extra1;extra2;extra3
+PELICULA;0;Inception;148;Ciencia ficcion;Warner Bros;;
+SERIE;1;Breaking Bad;47;Drama;;;
+DOCUMENTAL;2;Oceanos en peligro;90;Documental;Contaminacion marina;;
+PODCAST;3;Charlas de Software;60;Tecnologia;Carlos Vera;Spotify;
+STREAMING;4;Directo de Videojuegos;180;Gaming;NexusGamer;Twitch;1500
