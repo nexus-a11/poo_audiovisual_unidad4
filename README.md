@@ -133,7 +133,7 @@ Las columnas `extra` de `contenidos.csv` dependen del tipo:
 
 Modelo:
 
-![Diagrama del modelo](diagrama_modelo.png)
+![Diagrama del modelo](arquitectura_completa.png)
 
 Arquitectura MVC y repositorio:
 
