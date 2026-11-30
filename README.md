@@ -106,7 +106,7 @@ Las columnas `extra` de `contenidos.csv` dependen del tipo:
 - La escritura se hace primero en un archivo temporal y luego se mueve, para no dejar archivos a medias.
 - Los contenidos cargados conservan su `id` (constructor adicional en el modelo).
 
-### Etapa 2: refactorizacion y co4digo limpio
+### Etapa 2: refactorizacion y codigo limpio
 - Codigo duplicado de `mostrarDetalles()` eliminado con el patron *Template Method*: la clase base arma lo comun y cada subclase solo aporta lo suyo.
 - Metodos pequeños y con un solo proposito; constantes con nombre en lugar de textos repetidos.
 - Comentarios redundantes eliminados.
